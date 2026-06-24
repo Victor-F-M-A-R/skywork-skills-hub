@@ -1,0 +1,71 @@
+[submodule "skills/animations"]
+	path = skills/animations
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-animations.git
+
+[submodule "skills/architecture-designer"]
+	path = skills/architecture-designer
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-architecture-designer.git
+
+[submodule "skills/artifacts-builder"]
+	path = skills/artifacts-builder
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-artifacts-builder.git
+
+[submodule "skills/content_marketing"]
+	path = skills/content_marketing
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-content_marketing.git
+
+[submodule "skills/create-prd"]
+	path = skills/create-prd
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-create-prd.git
+
+[submodule "skills/ds"]
+	path = skills/ds
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-ds.git
+
+[submodule "skills/extract-design"]
+	path = skills/extract-design
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-extract-design.git
+
+[submodule "skills/frontend-design"]
+	path = skills/frontend-design
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-frontend-design.git
+
+[submodule "skills/marketing-psychology"]
+	path = skills/marketing-psychology
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-marketing-psychology.git
+
+[submodule "skills/short-drama-writer"]
+	path = skills/short-drama-writer
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-short-drama-writer.git
+
+[submodule "skills/stock-market-industry-analyst-and-predictor"]
+	path = skills/stock-market-industry-analyst-and-predictor
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-stock-market-industry-analyst-and-predictor.git
+
+[submodule "skills/template-based-apa-professional-paper"]
+	path = skills/template-based-apa-professional-paper
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-template-based-apa-professional-paper.git
+
+[submodule "skills/template-based-business-analysis-report"]
+	path = skills/template-based-business-analysis-report
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-template-based-business-analysis-report.git
+
+[submodule "skills/template-based-competitive-analysis"]
+	path = skills/template-based-competitive-analysis
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-template-based-competitive-analysis.git
+
+[submodule "skills/template-based-general-service-agreement"]
+	path = skills/template-based-general-service-agreement
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-template-based-general-service-agreement.git
+
+[submodule "skills/web-design-engineer"]
+	path = skills/web-design-engineer
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-web-design-engineer.git
+
+[submodule "skills/youtube-watcher"]
+	path = skills/youtube-watcher
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-youtube-watcher.git
+
+[submodule "skills/skill-repo-manager"]
+	path = skills/skill-repo-manager
+	url = https://github.com/Victor-F-M-A-R/skywork-skill-skill-repo-manager.git
